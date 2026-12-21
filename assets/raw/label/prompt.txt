@@ -1,0 +1,8 @@
+Use your built-in image generation tool to create ONE original image, then save it as label_raw.png in the current directory. Do not write or run any code except copying the generated file here. Reply only with the saved file path.
+
+Image: a flat, top-down record label (the round paper label at the centre of a vinyl record), square canvas, the circular label fills the canvas edge to edge, transparent background outside the circle.
+- Cream / off-white uncoated paper with fine paper grain and slight letterpress ink texture.
+- A wide rust-orange outer ring band (#C9502A) printed slightly unevenly, a thin charcoal hairline inside it.
+- Centre motif: one single horizontal sine-wave line in deep charcoal (#23201D) that runs calmly from the left, then wobbles, narrows and "buckles" with a sharp fold in the middle, then continues calmly to the right. Minimal, mid-century modern, two ink colours only.
+- A small round spindle hole exactly in the centre.
+- Absolutely NO text, letters, numbers, logos, faces, people or photos. Not based on any existing album cover.

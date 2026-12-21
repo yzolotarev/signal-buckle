@@ -1,0 +1,9 @@
+build/
+build_*.log
+# working research files (reference measurements, plots): not part of the public kit
+research/
+# generated audio (re-create with tools/make_test_material.py, tools/render_demos.sh, tools/make_listening_pack.py)
+demo/
+*.wav
+*.m4a
+__pycache__/

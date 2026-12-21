@@ -1,0 +1,5 @@
+Use your built-in image generation tool to create ONE original image, then save it as backdrop_raw.png in the current directory. Do not write or run any code except copying the generated file here. Reply only with the saved file path.
+
+Image: a seamless, subtle, dark background texture for an audio software panel, landscape 3:2.
+- Very dark warm charcoal (#1C1A18 to #24211E) felt / brushed-paper surface, fine even grain, soft and low contrast.
+- No objects, no text, no logos, no lighting hotspots, no vignette, no borders. Evenly lit so it can be tiled.
